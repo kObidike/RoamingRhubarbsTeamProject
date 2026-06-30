@@ -1,0 +1,14 @@
+[
+  "tests/test_extract.py::test_extract_data_ignores_blank_and_incomplete_rows",
+  "tests/test_extract.py::test_extract_data_reads_csv_rows_into_dictionaries",
+  "tests/test_extract.py::test_get_data_raises_for_missing_explicit_file",
+  "tests/test_extract.py::test_get_data_uses_provided_data_without_reading_file",
+  "tests/test_load.py::test_load_all_inserts_tables_in_foreign_key_safe_order",
+  "tests/test_load.py::test_load_all_rolls_back_if_insert_fails",
+  "tests/test_main.py::test_main_imports_pipeline_modules",
+  "tests/test_transform.py::test_format_helpers_return_database_friendly_types",
+  "tests/test_transform.py::test_normalise_data_shapes_rows_for_schema_and_preserves_foreign_keys",
+  "tests/test_transform.py::test_parse_items_ordered_splits_name_price_and_counts_duplicates",
+  "tests/test_transform.py::test_remove_sensitive_data_drops_customer_name_and_card_number",
+  "tests/test_transform.py::test_transform_does_not_return_sensitive_customer_fields"
+]
